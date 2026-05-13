@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.head{
+    background-color: aqua ;
+    font-size: 2rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    /* display: inline-block; */
+    padding: 2rems;
+    
+    
+}
+.navi{
+    background-color: rgb(174, 182, 245);
+    font-size: 1.2rem;
+}
+.ig{
+     padding-top:1.5rem; 
+     padding-bottom: 1rem;
+    /* margin: 2rem; */
+    float:center;
+    /* width: 100%; */
+    /* width: 10rem; */
+    max-width: 100%;
+    
+    
+    
+
+}
+.mg1{
+    border-radius: 2%;
+    max-width: 100%;
+     width: 4000px; 
+     height: 1000px; 
+    
+    
+}
+
+.points{
+    position: absolute;
+    top: 150px ;
+    left: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 2rem;
+    word-spacing: 0.5rem;
+    line-height: 100px;
+    color: rgb(0, 17, 255);
+   
+}
+.points ul li:hover{
+    color: blueviolet;
+}
+.about{
+    margin-top: 2rem;
+    padding-left: 1rem;
+    /* padding-top: 20rem; */
+    /* font-size: 2rem; */
+    background-color: rgb(189, 130, 245);
+    p{
+        text-indent: 50px;
+        font-size: 1.2rem;
+    }
+    word-spacing: 0.2rem;
+    line-height: 2rem;
+    border-radius: 2rem;
+    padding-bottom: 1rem;
+    padding-left: 2rem;
+    font-family: cursive;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+   
+}
+.serv{
+    padding-left: 2rem;
+    background-color: azure;
+    text-indent: 2rem;
+    text-align: justify;
+    line-height: 2rem;
+    p{
+        font-size: 1.2rem;
+        font-family: Arial, Helvetica, sans-serif;
+        padding-right: 2rem;
+        padding-bottom: 2rem;
+        padding-top: 3rem;
+    }
+    ul li{
+        color: burlywood;
+        font-size: 1.6rem;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif serif;
+        line-height: 3rem;
+    }
+    ul li:hover{
+        color: blue;
+    }
+    border-radius: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-color: black;
+    padding-bottom: 2rem;
+    padding-top: 2rem;
+}
+
+/* price section */
+.table{
+    h2{
+        padding-bottom: 1rem;
+    }
+    padding-left: 2rem;
+    padding-top: 2rem;
+    padding-right: 2rem;
+    font-size: 1.5rem;
+   
+    border-radius: 1rem;
+    border-radius: 2rem;
+    width: 100%;
+    padding-bottom: 2rem;
+    
+}
+/* .tds th,.tds td {
+    border-radius:0.1rem;
+    
+    width: 80%;
+    text-align: center;
+    font-family: cursive;
+    padding-bottom: 2rem;
+    border: 0.2rem solid #d1d1d1;
+    
+
+} */
+
+
+.tds{
+    text-align: center;
+    font-family: cursive;
+    padding-bottom: 2rem;
+    padding-top: 2rem;
+    border-collapse: collapse;
+    padding-bottom: 2rem;
+    height: 400px;
+    th ,td{
+        border: 0.2rem solid #d1d1d1;
+        
+       
+    }
+    
+}
+.tds thead{
+    background-color: aqua;
+    padding-top: 1rem;
+}
+
+
+.book{
+    margin-left: 2rem;
+    color: rgb(10, 131, 238);
+    width: 70%;
+    padding-bottom: 5rem;
+    font-size: 2rem;
+    a{
+        padding-left: 50%;
+        padding-top: 50%;
+        
+    }
+}
